@@ -8,13 +8,13 @@ PS: Partly Supported
 
 NS: Not Supported
 
-| UML Model Element                  |  MC  | MC Comment            |  ME  |      ME Comment       |
-|------------------------------------|------|-----------------------|------|-----------------------|
-| Class in a package                 |  NS  |                       |  FS  |                       |
-| Class in a component               |  FS  |                       |  NS  |                       | 
-| Class: Name                        |  FS  |                       |  FS  |                       | 
-| Class: isAbstract                  |  NS  |                       |  NS  |                       | 
-| Class: isActive                    |      |                       |      |                       | 
+| UML Model Element                    |  MC  | MC Comment            |  ME  |      ME Comment       |
+|--------------------------------------|------|-----------------------|------|-----------------------|
+| Class in a package                   |  NS  |                       |  FS  |                       |
+| Class in a component                 |  FS  |                       |  NS  |                       | 
+| Class: Name                          |  FS  |                       |  FS  |                       | 
+| Class: isAbstract                    |  NS  |                       |  NS  |                       | 
+| Class: isActive                      |      |                       |      |                       | 
 | Class: Visibility (Private, Public)|      |                       |      |                       |
 | Class Attribute                    |      |                       |      |                       |
 | Class Attribute: Name              |      |                       |      |                       |
