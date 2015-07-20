@@ -15,13 +15,13 @@ NS: Not Supported
 | Capsule in Model                     |      |                       |      |                       |
 | Component in Model                   |      |                       |      |                       |
 |                                      |      |                       |      |                       |
-| **Package**                          |  NS  |                       |  FS  |                       |
+| **Package**                          |      |                       |      |                       |
 | Class in Package                     |  NS  |                       |  FS  |                       |
 |                                      |      |                       |      |                       |
-| **Component**                          |  NS  |                       |  FS  |                       |
+| **Component**                        |      |                       |      |                       |
 | Class in Component                   |  FS  |                       |  NS  |                       | 
 |                                      |      |                       |      |                       |
-| **Class**                          |  FS  |                       |  FS  |                       | 
+| **Class**                            |      |                       |      |                       | 
 | Class: Name                          |  FS  |                       |  FS  |                       | 
 | Class: isAbstract                    |  NS  |                       |  NS  |                       | 
 | Class: isActive                      |      |                       |      |                       | 
@@ -48,7 +48,13 @@ NS: Not Supported
 | Class: Reception                   |      |                       |      |                       |
 | Class: nested signal               |      |                       |      |                       |
 | Class SM as a classifier behavior  |      |                       |      |                       |
-| Signal                             |      |                       |      |                       |
+| **Signal**                         |      |                       |      |                       |
+| Signal Property                     |      |                       |      |                       |
+| Signal Property: Name               |      |                       |      |                       |
+| Signal Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
+| Signal Property: isUnique          |      |                       |      |                       |
+| Signal Property: isOrdered         |      |                       |      |                       |
+| Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
 
 
 
