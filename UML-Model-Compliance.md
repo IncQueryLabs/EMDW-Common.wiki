@@ -12,16 +12,18 @@ NS: Not Supported
 |------------------------------------|------|-----------------------|------|-----------------------|
 | Class in a package                 |  NS  |                       |  FS  |                       |
 | Class in a component               |  FS  |                       |  NS  |                       | 
+| Class: Name                        |  FS  |                       |  FS  |                       | 
 | Class: isAbstract                  |  NS  |                       |  NS  |                       | 
 | Class: isActive                    |      |                       |      |                       | 
-| Class: Visibility                  |      |                       |      |                       |
+| Class: Visibility (Private, Public)|      |                       |      |                       |
 | Class Attribute                    |      |                       |      |                       |
 | Class Attribute: Type              |      |                       |      |                       |
 | Class Attribute: isDerived         |      |                       |      |                       |
-| Class Attribute: isOrdered         |      |                       |      |                       |
-| Class Attribute: Multiplicity      |      |                       |      |                       |
 | Class Attribute: isUnique          |      |                       |      |                       |
-| Class Attribute: Visibility        |      |                       |      |                       |
+| Class Attribute: isOrdered         |      |                       |      |                       |
+| Class Attribute: Visibility      
+  (Public, Private, Protected)       |      |                       |      |                       |
+| Class Attribute: Multiplicity      |      |                       |      |                       |
 | Class Attribute: Default           |      |                       |      |                       |
 | Class: Operation                   |      |                       |      |                       |
 | Class: Reception                   |      |                       |      |                       |
