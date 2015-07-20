@@ -55,6 +55,7 @@ NS: Not Supported
 | Signal Property: isUnique          |      |                       |      |                       |
 | Signal Property: isOrdered         |      |                       |      |                       |
 | Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
+| Signal Single Generalization       |      |                       |      |                       |
 
 
 
