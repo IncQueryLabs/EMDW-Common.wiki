@@ -17,14 +17,14 @@ NS: Not Supported
 | Class: isActive                    |      |                       |      |                       | 
 | Class: Visibility (Private, Public)|      |                       |      |                       |
 | Class Attribute                    |      |                       |      |                       |
-| Class Attribute: Type              |      |                       |      |                       |
+| Class Attribute: Name              |      |                       |      |                       |
+| Class Attribute: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
 | Class Attribute: isDerived         |      |                       |      |                       |
 | Class Attribute: isUnique          |      |                       |      |                       |
 | Class Attribute: isOrdered         |      |                       |      |                       |
-| Class Attribute: Visibility      
-  (Public, Private, Protected)       |      |                       |      |                       |
-| Class Attribute: Multiplicity      |      |                       |      |                       |
-| Class Attribute: Default           |      |                       |      |                       |
+| Class Attribute: Visibility<BR>(Public, Private, Protected)       |      |                       |  |                       |
+| Class Attribute: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
+| Class Attribute: Default Value     |      |                       |      |                       |
 | Class: Operation                   |      |                       |      |                       |
 | Class: Reception                   |      |                       |      |                       |
 | Class: nested signal               |      |                       |      |                       |
