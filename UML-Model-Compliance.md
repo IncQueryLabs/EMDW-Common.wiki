@@ -10,21 +10,31 @@ NS: Not Supported
 
 | UML Model Element                    |  MC  | MC Comment            |  ME  |      ME Comment       |
 |--------------------------------------|------|-----------------------|------|-----------------------|
-| Class in a package                   |  NS  |                       |  FS  |                       |
-| Class in a component                 |  FS  |                       |  NS  |                       | 
+| **Model**                                |      |                       |      |                       |
+| Package in Model                     |      |                       |      |                       |
+| Capsule in Model                     |      |                       |      |                       |
+| Component in Model                   |      |                       |      |                       |
+|                                      |      |                       |      |                       |
+| **Package**                          |  NS  |                       |  FS  |                       |
+| Class in Package                     |  NS  |                       |  FS  |                       |
+|                                      |      |                       |      |                       |
+| **Component**                          |  NS  |                       |  FS  |                       |
+| Class in Component                   |  FS  |                       |  NS  |                       | 
+|                                      |      |                       |      |                       |
+| **Class**                          |  FS  |                       |  FS  |                       | 
 | Class: Name                          |  FS  |                       |  FS  |                       | 
 | Class: isAbstract                    |  NS  |                       |  NS  |                       | 
 | Class: isActive                      |      |                       |      |                       | 
 | Class: Visibility (Private, Public)|      |                       |      |                       |
-| Class Attribute                    |      |                       |      |                       |
-| Class Attribute: Name              |      |                       |      |                       |
-| Class Attribute: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
-| Class Attribute: isDerived         |      |                       |      |                       |
-| Class Attribute: isUnique          |      |                       |      |                       |
-| Class Attribute: isOrdered         |      |                       |      |                       |
-| Class Attribute: Visibility<BR>(Public, Private, Protected)       |      |                       |  |                       |
-| Class Attribute: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
-| Class Attribute: Default Value     |      |                       |      |                       |
+| Class Property                     |      |                       |      |                       |
+| Class Property: Name               |      |                       |      |                       |
+| Class Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
+| Class Property: isDerived         |      |                       |      |                       |
+| Class Property: isUnique          |      |                       |      |                       |
+| Class Property: isOrdered         |      |                       |      |                       |
+| Class Property: Visibility<BR>(Public, Private, Protected)       |      |                       |  |                       |
+| Class Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
+| Class Property: Default Value     |      |                       |      |                       |
 | Class: Operation                   |      |                       |      |                       |
 | Class Operation: Name              |      |                       |      |                       |
 | Class Operation: isStatic          |      |                       |      |                       |
@@ -38,6 +48,7 @@ NS: Not Supported
 | Class: Reception                   |      |                       |      |                       |
 | Class: nested signal               |      |                       |      |                       |
 | Class SM as a classifier behavior  |      |                       |      |                       |
+| Signal                             |      |                       |      |                       |
 
 
 
