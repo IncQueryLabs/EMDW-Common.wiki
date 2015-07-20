@@ -30,7 +30,7 @@ NS: Not Supported
 | Class Operation: isStatic          |      |                       |      |                       |
 | Class Operation Parameter          |      |                       |      |                       |
 | Class Operation Parameter: Name    |      |                       |      |                       |
-| Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
+| Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
 | Class Operation Parameter: isUnique  |      |                       |      |                       |
 | Class Operation Parameter: isOrdered  |      |                       |      |                       |
 | Class Operation Parameter: Direction<BR>(in, out, inout, return)       |      |                       |  |                       |
