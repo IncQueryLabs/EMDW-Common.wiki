@@ -38,6 +38,8 @@ NS: Not Supported
 | Class: Operation                   |      |                       |      |                       |
 | Class Operation: Name              |      |                       |      |                       |
 | Class Operation: isStatic          |      |                       |      |                       |
+| Class Operation: Constructor       |      |                       |      |                       |
+| Class Operation: Destructor        |      |                       |      |                       |
 | Class Operation Parameter          |      |                       |      |                       |
 | Class Operation Parameter: Name    |      |                       |      |                       |
 | Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
