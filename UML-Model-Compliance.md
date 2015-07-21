@@ -48,6 +48,7 @@ NS: Not Supported
 | Class: Reception                   |      |                       |      |                       |
 | Class: nested signal               |      |                       |      |                       |
 | Class SM as a classifier behavior  |      |                       |      |                       |
+|                                      |      |                       |      |                       |
 | **Signal**                         |      |                       |      |                       |
 | Signal Property                     |      |                       |      |                       |
 | Signal Property: Name               |      |                       |      |                       |
