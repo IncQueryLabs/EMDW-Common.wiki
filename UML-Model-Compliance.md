@@ -8,15 +8,15 @@ PS: Partly Supported
 
 NS: Not Supported
 
-| UML Model Element                    |  MC  | MC Comment            |  ME  |      ME Comment       |
-|--------------------------------------|------|-----------------------|------|-----------------------|
-| **Model**                            |      |                       |      |                       |
-| Package in Model                     | FS   |                       |      |                       |
-| Capsule in Model                     |      |                       |      |                       |
-| Component in Model                   | FS   |                       |      |                       |
-|                                      |      |                       |      |                       |
-| **Package**                          |      |                       |      |                       |
-| Class in Package                     |  PS  | Classes in packages inside components are supported |  FS  |                       |
+| UML Model Element                         |  MC  | MC Comment            |  ME  |      ME Comment       |
+|-------------------------------------------|------|-----------------------|------|-----------------------|
+| **Model**                                 |      |                       |      |                       |
+| Package in Model                          | FS   |                       |      |                       |
+| Capsule in Model                          |      |                       |      |                       |
+| Component in Model                        | FS   |                       |      |                       |
+|                                           |      |                       |      |                       |
+| **Package**                               |      |                       |      |                       |
+| Class in Package                          |  PS  | Classes in packages inside components are supported |  FS  |                       |
 |                                      |      |                       |      |                       |
 | **Component**                        |      |                       |      |                       |
 | Class in Component                   |  FS  |                       |  NS  |                       | 
