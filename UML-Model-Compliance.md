@@ -65,9 +65,14 @@ NS: Not Supported
 | Transition                           |      |                       |      |                       |
 | Transition: Name                     |      |                       |      |                       |
 | Transition: Kind<BR>(External, Internal)   |      |                       |      |                       |
-| Transition: Effect rALF OpaqueBehavior|      |                       |      |                       |
+| Transition: Effect (rALF OpaqueBehavior)|      |                       |      |                       |
 | Transition: multiple Trigger      |      |                       |      |                       |
 | Transition: SignalEvent as Trigger|      |                       |      |                       |
+| Transition: Guard Constraint (rALF OpaqueExpression)|      |                       | |                       |
+| State                           |      |                       |      |                       |
+| State: Name                     |      |                       |      |                       |
+| State: Entry (rALF OpaqueBehavior)|      |                       |      |                       |
+| State: Exit (rALF OpaqueBehavior)|      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Port**                             |      |                       |      |                       |
 
