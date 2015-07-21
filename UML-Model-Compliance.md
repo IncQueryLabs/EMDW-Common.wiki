@@ -51,6 +51,7 @@ NS: Not Supported
 | Class: Signal               |      |                       |      |                       |
 | Class: Port                 |      |                       |      |                       |
 | Class: State Machine as OwnedBehavior (marked as Classifier Behavior)  |      |                       |      |                       |
+| Class: Generalization (single, multiple) |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Signal**                         |      |                       |      |                       |
 | Signal Property                     |      |                       |      |                       |
