@@ -46,8 +46,9 @@ NS: Not Supported
 | Class Operation Parameter: Direction<BR>(in, out, inout, return)       |      |                       |  |                       |
 | Class Operation Parameter: Multiplicity<BR> (1,0..1,0..\*,1..\*)|      |                       |      |                       |
 | Class: Reception                   |      |                       |      |                       |
-| Class: nested signal               |      |                       |      |                       |
-| Class SM as a classifier behavior  |      |                       |      |                       |
+| Class: Signal               |      |                       |      |                       |
+| Class: Port                 |      |                       |      |                       |
+| Class: State Machine as OwnedBehavior (marked as Classifier Behavior)  |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Signal**                         |      |                       |      |                       |
 | Signal Property                     |      |                       |      |                       |
@@ -57,6 +58,10 @@ NS: Not Supported
 | Signal Property: isOrdered         |      |                       |      |                       |
 | Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
 | Signal Single Generalization       |      |                       |      |                       |
+|                                      |      |                       |      |                       |
+| **Port**                             |      |                       |      |                       |
+|                                      |      |                       |      |                       |
+| **State Machine**                    |      |                       |      |                       |
 
 
 
