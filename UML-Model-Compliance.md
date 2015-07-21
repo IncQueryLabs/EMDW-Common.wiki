@@ -77,6 +77,16 @@ NS: Not Supported
 | State: Entry (rALF OpaqueBehavior)|      |                       |      |                       |
 | State: Exit (rALF OpaqueBehavior)|      |                       |      |                       |
 |                                      |      |                       |      |                       |
+| **Association**                      |      |                       |      |                       |
+| Association: Name                    |      |                       |      |                       |
+| Association Member End: Name         |      |                       |      |                       |
+| Association Member End: Owner (Association)|      |                       |      |                       |
+| Association Member End: Navigability  |      |                       |      |                       |
+| Association Member End: Multiplicity<BR>(1,0..1,0..\*,1..\*)|      |                       |      |                                      |      |                       |      |                       |
+| **Association Class**                |      |                       |      |                       |
+|                                      |      |                       |      |                       |
+| **Data Type**                        |      |                       |      |                       |
+|                                      |      |                       |      |                       |
 | **Port**                             |      |                       |      |                       |
 
 
