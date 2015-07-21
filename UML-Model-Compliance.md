@@ -59,9 +59,17 @@ NS: Not Supported
 | Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
 | Signal Single Generalization       |      |                       |      |                       |
 |                                      |      |                       |      |                       |
-| **Port**                             |      |                       |      |                       |
-|                                      |      |                       |      |                       |
 | **State Machine**                    |      |                       |      |                       |
+| Initial PseudoState                  |      |                       |      |                       |
+| Terminate PseudoState (only in a Class)|      |                       |      |                       |
+| Transition                           |      |                       |      |                       |
+| Transition: Name                     |      |                       |      |                       |
+| Transition: Kind<BR>(External, Internal)   |      |                       |      |                       |
+| Transition: Effect rALF OpaqueBehavior|      |                       |      |                       |
+| Transition: multiple Trigger      |      |                       |      |                       |
+| Transition: SignalEvent as Trigger|      |                       |      |                       |
+|                                      |      |                       |      |                       |
+| **Port**                             |      |                       |      |                       |
 
 
 
