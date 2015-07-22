@@ -82,7 +82,10 @@ NS: Not Supported
 | Association Member End: Name         |      |                       |      |                       |
 | Association Member End: Owner (Association)|      |                       |      |                       |
 | Association Member End: Navigability  |      |                       |      |                       |
-| Association Member End: Multiplicity<BR>(1,0..1,0..\*,1..\*)|      |                       |      |                                      |      |                       |      |                       |
+| Association Member End: Multiplicity<BR>(1,0..1,0..\*,1..\*)|      |                       |      
+| Association Member End: isOrdered|      |                       |      |                       |
+| Association Member End: isUnique    |      |                       |      |                       |
+|                                      |      |                       |      |                       |
 | **Association Class**                |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Data Type**                        |      |                       |      |                       |
