@@ -41,16 +41,18 @@ NS: Not Supported
 | Class: Operation                   |      |                       |      |                       |
 | Class Operation: Name              |      |                       |      |                       |
 | Class Operation: isStatic          |      |                       |      |                       |
-| Class Operation: Constructor       |      |                       |      |                       |
-| Class Operation: Destructor        |      |                       |      |                       |
+| Class Operation: Constructor (name: Class name)|      |                       |      |                       |
+| Class Operation: Destructor (name: destroy) |      |                       |      |                       |
 | Class Operation Parameter          |      |                       |      |                       |
 | Class Operation Parameter: Name    |      |                       |      |                       |
-| Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
+| Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types<BR>* Class  |      |                       |      |                       |
 | Class Operation Parameter: isUnique  |      |                       |      |                       |
 | Class Operation Parameter: isOrdered  |      |                       |      |                       |
 | Class Operation Parameter: Direction<BR>(in, out, inout, return)       |      |                       |  |                       |
 | Class Operation Parameter: Multiplicity<BR> (1,0..1,0..\*,1..\*)|      |                       |      |                       |
 | Class: Reception                   |      |                       |      |                       |
+| Class Reception: Name              |      |                       |      |                       |
+| Class Reception: Signal            |      |                       |      |                       |
 | Class: Signal               |      |                       |      |                       |
 | Class: Port                 |      |                       |      |                       |
 | Class: State Machine as OwnedBehavior (marked as Classifier Behavior)  |      |                       |      |                       |
