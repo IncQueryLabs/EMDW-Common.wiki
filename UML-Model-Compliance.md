@@ -90,12 +90,14 @@ NS: Not Supported
 | Association Member End: isUnique    |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Association Class**                |      |                       |      |                       |
+| Elements from Class                  |      |                       |      |                       |
+| Elements from Association            |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Data Type**                        |      |                       |      |                       |
 | UML Primitive Types (Integer, String, Real)|      |                       |      |                       |
 | Enumeration                          |      |                       |      |                       |
 | Structured Type                      |      |                       |      |                       |
-| Named Primitive Types                |      |                       |      |                       |
+| Named Primitive Types (Data Type generalizing a primitive type)|      |                       |      |                       |
 | Constrained Types                    |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Port**                             |      |                       |      |                       |
