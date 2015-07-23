@@ -17,9 +17,12 @@ NS: Not Supported
 |                                           |      |                       |      |                       |
 | **Package**                               |      |                       |      |                       |
 | Class in Package                          |  PS  | Classes in packages inside components are supported |  FS  |                       |
+| Data Type in Package                 |      |                       |      |                       | 
+| SignalEvent in Package               |      |                       |      |                       | 
 |                                      |      |                       |      |                       |
 | **Component**                        |      |                       |      |                       |
-| Class in Component                   |  FS  |                       |  NS  |                       | 
+| Package in Component                 |      |                       |      |                       | 
+| Class in Component                   |      |                       |      |                       | 
 |                                      |      |                       |      |                       |
 | **Class**                            |      |                       |      |                       | 
 | Class: Name                          |  FS  |                       |  FS  |                       | 
@@ -89,9 +92,14 @@ NS: Not Supported
 | **Association Class**                |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Data Type**                        |      |                       |      |                       |
+| UML Primitive Types (Integer, String, Real)|      |                       |      |                       |
+| Enumeration                          |      |                       |      |                       |
+| Structured Type                      |      |                       |      |                       |
+| Named Primitive Types                |      |                       |      |                       |
+| Constrained Types                    |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Port**                             |      |                       |      |                       |
-
+|                                      |      |                       |      |                       |
 
 
 
