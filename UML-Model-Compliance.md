@@ -65,6 +65,7 @@ NS: Not Supported
 | Signal Property: isUnique          |      |                       |      |                       |
 | Signal Property: isOrdered         |      |                       |      |                       |
 | Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
+| Signal Property: Visibility (Public)|      |                       |      |                       |
 | Signal Single Generalization       |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **State Machine**                    |      |                       |      |                       |
@@ -98,9 +99,19 @@ NS: Not Supported
 | **Data Type**                        |      |                       |      |                       |
 | UML Primitive Types (Integer, String, Real)|      |                       |      |                       |
 | Enumeration                          |      |                       |      |                       |
-| Structured Type                      |      |                       |      |                       |
 | Named Primitive Types (Data Type generalizing a primitive type)|      |                       |      |                       |
 | Constrained Types                    |      |                       |      |                       |
+|                                      |      |                       |      |                       |
+| **Structured Data Type**                        |      |                       |      |                       |
+| Structured Type: Name |      |                       |      |                       |
+| Structured Type Property |      |                       |      |                       |
+| Structured Type Property |      |                       |      |                       |
+| Structured Type Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
+| Structured Type Property: isUnique          |      |                       |      |                       |
+| Structured Type Property: isOrdered         |      |                       |      |                       |
+| Structured Type Property: Visibility (Public)|      |                       |      |                       |
+| Structured Type Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
+| Structured Type Single generalization |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Port**                             |      |                       |      |                       |
 |                                      |      |                       |      |                       |
