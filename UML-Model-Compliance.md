@@ -97,7 +97,7 @@ NS: Not Supported
 | Elements from Association            |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Data Type**                        |      |                       |      |                       |
-| UML Primitive Types (Integer, String, Real)|      |                       |      |                       |
+| UML Primitive Types (Boolean, Integer, String, Real)|      |                       |      |                       |
 | Enumeration                          |      |                       |      |                       |
 | Named Primitive Types (Data Type generalizing a primitive type)|      |                       |      |                       |
 | Constrained Types                    |      |                       |      |                       |
