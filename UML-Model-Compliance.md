@@ -17,92 +17,92 @@ NS: Not Supported
 |                                           |      |                       |      |                       |
 | **Package**                               |      |                       |      |                       |
 | Class in Package                          |  PS  | Classes in packages inside components are supported |  FS  |                       |
-| Data Type in Package                 |      |                       |      |                       | 
-| SignalEvent in Package               |      |                       |      |                       | 
+| Data Type in Package                 |  NS    |                       |      |                       | 
+| SignalEvent in Package               |      | Class Event or Protocol Signal, please clarify this part |      |                       | 
 |                                      |      |                       |      |                       |
 | **Component**                        |      |                       |      |                       |
-| Package in Component                 |      |                       |      |                       | 
-| Class in Component                   |      |                       |      |                       | 
+| Package in Component                 | FS   |                       |      |                       | 
+| Class in Component                   | FS   |                       |      |                       | 
 |                                      |      |                       |      |                       |
 | **Class**                            |      |                       |      |                       | 
 | Class: Name                          |  FS  |                       |  FS  |                       | 
-| Class: isAbstract                    |  NS  |                       |  NS  |                       | 
-| Class: isActive                      |      |                       |      |                       | 
-| Class: Visibility (Private, Public)|      |                       |      |                       |
-| Class Property                     |      |                       |      |                       |
-| Class Property: Name               |      |                       |      |                       |
-| Class Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
-| Class Property: isDerived         |      |                       |      |                       |
-| Class Property: isUnique          |      |                       |      |                       |
-| Class Property: isOrdered         |      |                       |      |                       |
-| Class Property: Visibility<BR>(Public, Private, Protected)       |      |                       |  |                       |
-| Class Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
-| Class Property: Default Value     |      |                       |      |                       |
-| Class: Operation                   |      |                       |      |                       |
-| Class Operation: Name              |      |                       |      |                       |
-| Class Operation: isStatic          |      |                       |      |                       |
-| Class Operation: Constructor (name: Class name)|      |                       |      |                       |
-| Class Operation: Destructor (name: destroy) |      |                       |      |                       |
-| Class Operation Parameter          |      |                       |      |                       |
-| Class Operation Parameter: Name    |      |                       |      |                       |
-| Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types<BR>* Class  |      |                       |      |                       |
-| Class Operation Parameter: isUnique  |      |                       |      |                       |
-| Class Operation Parameter: isOrdered  |      |                       |      |                       |
-| Class Operation Parameter: Direction<BR>(in, out, inout, return)       |      |                       |  |                       |
-| Class Operation Parameter: Multiplicity<BR> (1,0..1,0..\*,1..\*)|      |                       |      |                       |
-| Class: Reception                   |      |                       |      |                       |
-| Class Reception: Name              |      |                       |      |                       |
-| Class Reception: Signal            |      |                       |      |                       |
-| Class: Signal               |      |                       |      |                       |
-| Class: Port                 |      |                       |      |                       |
-| Class: State Machine as OwnedBehavior (marked as Classifier Behavior)  |      |                       |      |                       |
-| Class: Generalization (single, multiple) |      |                       |      |                       |
+| Class: isAbstract                    |  NS  |Is this feature is required? |  NS  |                       | 
+| Class: isActive                      | NS   |                       |      |                       | 
+| Class: Visibility (Private, Public)|   NS   |                       |      |                       |
+| Class Property                     |   FS   |                       |      |                       |
+| Class Property: Name               |   FS   |                       |      |                       |
+| Class Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |   PS   |                       |      |                       |
+| Class Property: isDerived         |  NS    |                       |      |                       |
+| Class Property: isUnique          |  FS    |                       |      |                       |
+| Class Property: isOrdered         |  Fully    |                       |      |                       |
+| Class Property: Visibility<BR>(Public, Private, Protected)       |  FS    |                       |  |                       |
+| Class Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |  FS    |                       |      |                       |
+| Class Property: Default Value     |   NS   | How to define this for complex types? |      |                       |
+| Class: Operation                   |  FS    |                       |      |                       |
+| Class Operation: Name              |  FS    |                       |      |                       |
+| Class Operation: isStatic          |  FS    |                       |      |                       |
+| Class Operation: Constructor (name: Class name)| FS   | Based on name  |      |                       |
+| Class Operation: Destructor (name: destroy) |  FS   | based on name     |      |                       |
+| Class Operation Parameter          |  FS    |                       |      |                       |
+| Class Operation Parameter: Name    | FS     |                       |      |                       |
+| Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types<BR>* Class  | PS     |                       |      |                       |
+| Class Operation Parameter: isUnique  |  FS    |                       |      |                       |
+| Class Operation Parameter: isOrdered  |   FS   |                       |      |                       |
+| Class Operation Parameter: Direction<BR>(in, out, inout, return)       |  ?    | Specify behaviour |  |                       |
+| Class Operation Parameter: Multiplicity<BR> (1,0..1,0..\*,1..\*)|      |       FS                |      |                       |
+| Class: Reception                   |  FS    |                       |      |                       |
+| Class Reception: Name              |      | Not used -> please specify how to use this information  |      |                       |
+| Class Reception: Signal            | FS     |                       |      |                       |
+| Class: Signal               |   FS   |                       |      |                       |
+| Class: Port                 |   NS   |                       |      |                       |
+| Class: State Machine as OwnedBehavior (marked as Classifier Behavior)  |  FS    |                       |      |                       |
+| Class: Generalization (single, multiple) |  NS    |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Signal**                         |      |                       |      |                       |
-| Signal Property                     |      |                       |      |                       |
-| Signal Property: Name               |      |                       |      |                       |
-| Signal Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
-| Signal Property: isUnique          |      |                       |      |                       |
-| Signal Property: isOrdered         |      |                       |      |                       |
-| Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
-| Signal Property: Visibility (Public)|      |                       |      |                       |
-| Signal Single Generalization       |      |                       |      |                       |
+| Signal Property                     |  FS    |                       |      |                       |
+| Signal Property: Name               |  FS    |                       |      |                       |
+| Signal Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |  PS    |                       |      |                       |
+| Signal Property: isUnique          |   FS   |                       |      |                       |
+| Signal Property: isOrdered         |   FS   |                       |      |                       |
+| Signal Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |   FS   |                       |      |                       |
+| Signal Property: Visibility (Public)|  FS    |                       |      |                       |
+| Signal Single Generalization       |   FS   |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **State Machine**                    |      |                       |      |                       |
-| Initial PseudoState                  |      |                       |      |                       |
-| Terminate PseudoState (only in a Class)|      |                       |      |                       |
+| Initial PseudoState                  |   FS   |                       |      |                       |
+| Terminate PseudoState (only in a Class)|  FS    |                      |      |                       |
 | Transition                           |      |                       |      |                       |
-| Transition: Name                     |      |                       |      |                       |
-| Transition: Kind<BR>(External, Internal)   |      |                       |      |                       |
-| Transition: Effect (rALF OpaqueBehavior)|      |                       |      |                       |
-| Transition: multiple Trigger      |      |                       |      |                       |
-| Transition: SignalEvent as Trigger|      |                       |      |                       |
-| Transition: Guard Constraint (rALF OpaqueExpression)|      |                       | |                       |
-| State                           |      |                       |      |                       |
-| State: Name                     |      |                       |      |                       |
-| State: Entry (rALF OpaqueBehavior)|      |                       |      |                       |
-| State: Exit (rALF OpaqueBehavior)|      |                       |      |                       |
+| Transition: Name                     |  FS    |                       |      |                       |
+| Transition: Kind<BR>(External, Internal)   |   ?   | As internal trigger?                       |      |                       |
+| Transition: Effect (rALF OpaqueBehavior)| PS     | Not yet integrated with rALF generator |      |                       |
+| Transition: multiple Trigger      |  NS    | We have an explicit validation rule NOT to allow multiple triggers -> please clarify |      |                       |
+| Transition: SignalEvent as Trigger|  FS    |                       |      |                       |
+| Transition: Guard Constraint (rALF OpaqueExpression)|  PS    |  Not yet integrated with rALF generator  | |                       |
+| State                           |   FS   |                       |      |                       |
+| State: Name                     |   FS   |                       |      |                       |
+| State: Entry (rALF OpaqueBehavior)|   PS   | Not yet integrated with rALF generator  |      |                       |
+| State: Exit (rALF OpaqueBehavior)|  PS    |  Not yet integrated with rALF generator  |      |                       |
 |                                      |      |                       |      |                       |
 | **Association**                      |      |                       |      |                       |
-| Association: Name                    |      |                       |      |                       |
-| Association Member End: Name         |      |                       |      |                       |
-| Association Member End: Owner (Association)|      |                       |      |                       |
-| Association Member End: Navigability  |      |                       |      |                       |
-| Association Member End: Multiplicity<BR>(1,0..1,0..\*,1..\*)|      |                       |      
-| Association Member End: isOrdered|      |                       |      |                       |
-| Association Member End: isUnique    |      |                       |      |                       |
+| Association: Name                    |   FS   |                       |      |                       |
+| Association Member End: Name         |   FS   |                       |      |                       |
+| Association Member End: Owner (Association)|  ?    | What to do with this information?|      |                       |
+| Association Member End: Navigability  |  NS    | Do not understand this in context with xtUML |      |                       |
+| Association Member End: Multiplicity<BR>(1,0..1,0..\*,1..\*)|  FS    |                       |      
+| Association Member End: isOrdered|  FS    |                       |      |                       |
+| Association Member End: isUnique    | FS     |                       |      |                       |
 |                                      |      |                       |      |                       |
-| **Association Class**                |      |                       |      |                       |
+| **Association Class**                |  NS    |                       |      |                       |
 | Elements from Class                  |      |                       |      |                       |
 | Elements from Association            |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Data Type**                        |      |                       |      |                       |
-| UML Primitive Types (Boolean, Integer, String, Real)|      |                       |      |                       |
-| Enumeration                          |      |                       |      |                       |
-| Named Primitive Types (Data Type generalizing a primitive type)|      |                       |      |                       |
-| Constrained Types                    |      |                       |      |                       |
+| UML Primitive Types (Boolean, Integer, String, Real)|  FS    |                       |      |                       |
+| Enumeration                          |  NS    |                       |      |                       |
+| Named Primitive Types (Data Type generalizing a primitive type)|  NS    |                       |      |                       |
+| Constrained Types                    |  NS    |                       |      |                       |
 |                                      |      |                       |      |                       |
-| **Structured Data Type**                        |      |                       |      |                       |
+| **Structured Data Type** |   NS   |                       |      |                       |
 | Structured Type: Name |      |                       |      |                       |
 | Structured Type Property |      |                       |      |                       |
 | Structured Type Property |      |                       |      |                       |
@@ -113,9 +113,5 @@ NS: Not Supported
 | Structured Type Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |      |                       |      |                       |
 | Structured Type Single generalization |      |                       |      |                       |
 |                                      |      |                       |      |                       |
-| **Port**                             |      |                       |      |                       |
+| **Port**                             |  NS    |                       |      |                       |
 |                                      |      |                       |      |                       |
-
-
-
-
