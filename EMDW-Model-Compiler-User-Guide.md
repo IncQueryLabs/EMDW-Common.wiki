@@ -1,11 +1,9 @@
-## Downloads
+## Installation
 
 ### Required Eclipse
 * [Eclipse IDE for Eclipse Committers (Mars)](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers-450/marsr)
 
-### Installation from update site
-
-#### Composite Update site
+### Installing EMDW Model Compiler features from update site
 
 * EMDW-MC and Runtime composite update site
   * Update site: ```http://static.incquerylabs.com/projects/ericsson/milestones/latest/```
@@ -22,18 +20,16 @@
     * Eclipse C/C++ Development Tools (CDT) (please note that if you would like to execute the generated C++ code segments within Eclipse you need this feature)
     * CUTE C++ testing framework
 
-![Update site selection](./images/installFromUpdateSite.png)
+![Update site selection](./images/mc/installFromUpdateSite.png)
 
 Some security warnings may appear regarding unsigned content, this is normal for Eclipse plugins not provided by Eclipse.org, just click OK. In addition, accept all licenses as well.
 
 After the installation has completed and Eclipse has restarted, you should see the new features in the installation details window and in the `Installation history`.
 
-![Installation History](./images/installationHistory.png)
+![Installation History](./images/mc/installationHistory.png)
 
 
-## User guide
-
-### Opening models with Papyrus
+## Opening models with Papyrus
 
 #### If you did not install CDT features
 
@@ -41,46 +37,42 @@ Papyrus has its own perspective defined for working with UML models. In the `Pro
 
 #### If you installed CDT features
 
-In Papyrus perspective in the Project Explorer you will not see the model by default. Open **Customize View...** and check out **Di view** then you will see the original files (not the virtual element mentioned before).
+In Papyrus perspective in the Project Explorer you will not see the model by default. Open `Customize View...` and remove the checkbox from `Di view` then you will see the original files (not the virtual element mentioned before).
 
+## Importing example projects
 
-### Invoking the code generation
+There is a simple model packaged up with the installation of EMDW. Just select `New`, `Example...` and then in the `EMDW model Examples` category, select `Class based Ping-Pong example model`.
+Next, select the project from the list to add the example to your workspace.
 
-The model compiler can be executed using the local menu of the Papyrus editor when the selection is a Model object. `Generate CPP code for selected UML model` entry. This just appears when right clicking in any diagram placed under the Model directly.
+![New Example Project wizard](./images/mc/exampleWizard.png)
 
-![Context menu](./images/codegenContextMenu.png)
+![Example selection wizard](./images/mc/pingpongExample.png)
 
-This transforms the xtUML model to the CPPModel and generates the C++ code.
+## Invoking the code generation
 
-The following files/directories are generated:
- - .xtuml and .cppmodel with source model's name
- - directory for components
- - directory for packages in components
- - body (.cc) and header (.hh) files for classes into their owner component's/package's directory (please only use packages in components)
+The model compiler can be executed using the local menu of the Papyrus `Model Explorer` view when the selection is a `Model` object (this is the root element).
+Click on the `Generate CPP code for selected UML model` entry to generate the C++ code.
+
+![Context menu](./images/mc/codegenContextMenu.png)
+
+After the generation is complete, the workspace will contain a new project named `com.ericsson.emdw.cpp.generated.code.<model_name>`
 
 The followings are not generated yet:
- - body and header files for components and packages
+ - any files related to elements outside of components (e.g. global classes or type definitions)
 
-## Demo files
+## Compiling the generated code
 
-Sample model structure:
+The generated project contains a Makefile in the root directory and the code is set up with an empty main file so simply calling `make` in the command line is enough to compile the whole project.
 
-![Sample model structure](./images/sampleModelStructure.png)
+### For advanced users with experience with CDT
 
-Generated directories/files:
- - .\emdw-cpp-gen: main directory for the generated codes near the source model
- - .\emdw-cpp-gen\Comp: directory for uml component which name is "Comp"
- - .\emdw-cpp-gen\Comp\Package1: directory for uml package called "Package1"
- - .\emdw-cpp-gen\Comp\Package1\Ping.hh: header file for uml class called "Ping"
- - .\emdw-cpp-gen\Comp\Package1\Ping.cc: body file for uml class called "Ping"
- - .\emdw-cpp-gen\Comp\Package1\Pong.hh: header file for uml class called "Pong"
- - .\emdw-cpp-gen\Comp\Package1\Pong.cc: body file for uml class called "Pong"
+You can import the generated project into CDT with selecting `Import`, `Project from existing Makefile`. This should set up the project with the proper CDT preferences and both compiling and running works from inside Eclipse. However, dealing with complexities like toolchains and paths may be required.
 
 ## Troubleshooting
 
-* In some cases, you may find that the xtUML model is not created or does not contain every information that you wanted to model in your UML model. This may be caused by not satisfying some of the assumed validation rules, as described on [[this page|Validation-Rules#uml]].
+* In some cases, you may find that the xtUML model is not created or does not contain every information that you wanted to model in your UML model. This may be caused by not satisfying some of the assumed validation rules.
 * The UML-to-xtUML transformation starts immediately after opening the Papyrus editor and modifications are mapped as they are made. However, you have to *save* your UML model in order to trigger the saving of the `.xtuml` file as well.
-* In some cases, the C++ code generation may fail without writing anything on the disk or showing any errors. This may be caused by not satisfying some of the assumed validation rules, as described on [[this page|Validation-Rules#xtuml-common]]
+* In some cases, the C++ code generation may fail without writing anything on the disk or showing any errors. This may be caused by not satisfying some of the assumed validation rules.
 
 ## Known issues
 
