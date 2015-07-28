@@ -76,13 +76,6 @@ Generated directories/files:
  - .\emdw-cpp-gen\Comp\Package1\Pong.hh: header file for uml class called "Pong"
  - .\emdw-cpp-gen\Comp\Package1\Pong.cc: body file for uml class called "Pong"
 
-## Release notes
-
-### July 2015
-
-* Code generation is now performed from Papyrus Model Explorer (right click on root Model object)
-* One-click project generation, the generated structure code contains all needed includes and is put in a correct folder hierarchy
-
 ## Troubleshooting
 
 * In some cases, you may find that the xtUML model is not created or does not contain every information that you wanted to model in your UML model. This may be caused by not satisfying some of the assumed validation rules, as described on [[this page|Validation-Rules#uml]].
