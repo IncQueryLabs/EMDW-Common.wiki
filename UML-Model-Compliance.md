@@ -18,7 +18,7 @@ NS: Not Supported
 | **Package**                               |      |                       |      |                       |
 | Class in Package                          |  PS  | Classes in packages inside components are supported |  FS  |                       |
 | Data Type in Package                 |  NS    |                       |      |                       | 
-| SignalEvent in Package               |      | Class Event or Protocol Signal, please clarify this part |      |                       | 
+| SignalEvent in Package               |      | Class Event or Protocol Signal, please clarify this part -> A: Both can bde defined in a package |      |                       | 
 |                                      |      |                       |      |                       |
 | **Component**                        |      |                       |      |                       |
 | Package in Component                 | FS   |                       |      |                       | 
