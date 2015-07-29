@@ -42,7 +42,7 @@ NS: Not Supported
 | Class Operation: Name              |  FS    |                       |      |                       |
 | Class Operation: isStatic          |  FS    |                       |      |                       |
 | Class Operation: Constructor (name: Class name)| FS   | Based on name  |      |                       |
-| Class Operation: Destructor (name: destroy) |  FS   | based on name     |      |                       |
+| Class Operation: Destructor (name: destroy) |  FS   | based on name -> A: the method name should be destroy and should have the destroy stereotype    |      |                       |
 | Class Operation Parameter          |  FS    |                       |      |                       |
 | Class Operation Parameter: Name    | FS     |                       |      |                       |
 | Class Operation Parameter: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Class<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types<BR>* Class  | PS     |                       |      |                       |
