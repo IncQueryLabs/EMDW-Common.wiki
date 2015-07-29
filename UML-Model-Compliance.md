@@ -49,7 +49,7 @@ NS: Not Supported
 | Class Operation Parameter: isUnique  |  FS    |                       |      |                       |
 | Class Operation Parameter: isOrdered  |   FS   |                       |      |                       |
 | Class Operation Parameter: Direction<BR>(in, out, inout, return)       |  ?    | Specify behaviour |  |                       |
-| Class Operation Parameter: Multiplicity<BR> (1,0..1,0..\*,1..\*)|      |       FS                |      |                       |
+| Class Operation Parameter: Multiplicity<BR> (1,0..1,0..\*,1..\*)| FS     |                      |      |                       |
 | Class: Reception                   |  FS    |                       |      |                       |
 | Class Reception: Name              |      | Not used -> please specify how to use this information  |      |                       |
 | Class Reception: Signal            | FS     |                       |      |                       |
