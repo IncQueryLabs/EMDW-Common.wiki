@@ -56,7 +56,7 @@ The project contains an UML model that can be used to try out the model compiler
 The model compiler can be executed using the local menu of the Papyrus `Model Explorer` view when the selection is a `Model` object (this is the root element).
 Click on the `Generate CPP code for selected UML model` entry to generate the C++ code.
 
-![Context menu](./images/mc/codegenContextMenu.png)
+![C++ Code Generation from Model Explorer](./images/mc/modelExplorerCodegeneration.png)
 
 After the generation is complete, the workspace will contain a new project named `com.ericsson.emdw.cpp.generated.code.<model_name>`
 
