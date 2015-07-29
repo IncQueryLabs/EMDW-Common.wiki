@@ -34,7 +34,7 @@ NS: Not Supported
 | Class Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |   PS   |                       |      |                       |
 | Class Property: isDerived         |  NS    |                       |      |                       |
 | Class Property: isUnique          |  FS    |                       |      |                       |
-| Class Property: isOrdered         |  Fully    |                       |      |                       |
+| Class Property: isOrdered         |  FS    |                       |      |                       |
 | Class Property: Visibility<BR>(Public, Private, Protected)       |  FS    |                       |  |                       |
 | Class Property: Multiplicity<BR> (1,0..1,0..\*,1..\*)      |  FS    |                       |      |                       |
 | Class Property: Default Value     |   NS   | How to define this for complex types? |      |                       |
