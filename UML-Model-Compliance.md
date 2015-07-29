@@ -87,7 +87,7 @@ NS: Not Supported
 | Association: Name                    |   FS   |                       |      |                       |
 | Association Member End: Name         |   FS   |                       |      |                       |
 | Association Member End: Owner (Association)|  ?    | What to do with this information? -> A: this is the only way how associations ends can be owned|      |                       |
-| Association Member End: Navigability  |  NS    | Do not understand this in context with xtUML |      |                       |
+| Association Member End: Navigability  |  PS    | Currently only bidirectional is supported |      |                       |
 | Association Member End: Multiplicity<BR>(1,0..1,0..\*,1..\*)|  FS    |                       |      
 | Association Member End: isOrdered|  FS    |                       |      |                       |
 | Association Member End: isUnique    | FS     |                       |      |                       |
