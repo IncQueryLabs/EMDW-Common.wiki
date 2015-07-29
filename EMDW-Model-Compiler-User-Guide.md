@@ -87,5 +87,5 @@ You can import the generated project into CDT with selecting `Import`, `Project 
 org.eclipse.emf.ecore.resource.Resource$IOWrappedException: The object 'A' is not contained in a resource.
 Caused by: org.eclipse.emf.ecore.xmi.DanglingHREFException: The object 'A' is not contained in a resource.
     ```
-  * **Cause**: Some UML elements that are not part of the model are transformed partially, see [#57](../../issues/57)
+  * **Cause**: Some UML elements that are not part of the model are transformed partially.
   * **Solution**: Ignore the error, the result of the save is still correct.
