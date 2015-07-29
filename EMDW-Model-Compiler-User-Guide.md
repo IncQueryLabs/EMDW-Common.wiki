@@ -42,11 +42,14 @@ In Papyrus perspective in the Project Explorer you will not see the model by def
 ## Importing example projects
 
 There is a simple model packaged up with the installation of EMDW. Just select `New`, `Example...` and then in the `EMDW model Examples` category, select `Class based Ping-Pong example model`.
-Next, select the project from the list to add the example to your workspace.
 
 ![New Example Project wizard](./images/mc/exampleWizard.png)
 
+Next, select the project from the list to add the example to your workspace.
+
 ![Example selection wizard](./images/mc/pingpongExample.png)
+
+The project contains an UML model that can be used to try out the model compiler.
 
 ## Invoking the code generation
 
