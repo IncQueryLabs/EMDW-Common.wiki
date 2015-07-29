@@ -26,7 +26,7 @@ NS: Not Supported
 |                                      |      |                       |      |                       |
 | **Class**                            |      |                       |      |                       | 
 | Class: Name                          |  FS  |                       |  FS  |                       | 
-| Class: isAbstract                    |  NS  |Is this feature is required? |  NS  |                       | 
+| Class: isAbstract                    |  NS  |Is this feature is required? -> A: yes please support this|  NS  |                       | 
 | Class: isActive                      | NS   |                       |      |                       | 
 | Class: Visibility (Private, Public)|   NS   |                       |      |                       |
 | Class Property                     |   FS   |                       |      |                       |
