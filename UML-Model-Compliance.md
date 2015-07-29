@@ -75,7 +75,7 @@ NS: Not Supported
 | Transition: Name                     |  FS    |                       |      |                       |
 | Transition: Kind<BR>(External, Internal)   |   ?   | As internal trigger?                       |      |                       |
 | Transition: Effect (rALF OpaqueBehavior)| PS     | Not yet integrated with rALF generator |      |                       |
-| Transition: multiple Trigger      |  NS    | We have an explicit validation rule NOT to allow multiple triggers -> please clarify |      |                       |
+| Transition: single/multiple Trigger      |  PS    | Currently only single is supported ( We have an explicit validation rule NOT to allow multiple triggers ) |      |                       |
 | Transition: SignalEvent as Trigger|  FS    |                       |      |                       |
 | Transition: Guard Constraint (rALF OpaqueExpression)|  PS    |  Not yet integrated with rALF generator  | |                       |
 | State                           |   FS   |                       |      |                       |
