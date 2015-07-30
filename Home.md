@@ -5,7 +5,7 @@ Welcome to the EMDW-Common wiki!
  * [[Model Compiler|EMDW-Model-Compiler-User-Guide]]
 
 ## Architecture
- * Model Executor|EMDW-Model-Executor-Architecture]]
+ * [[Model Executor|EMDW-Model-Executor-Architecture]]
  * [Model Compiler](https://github.com/IncQueryLabs/EMDW-MC/wiki/Architecture)
 
 ## [[UML Model Compliance|UML-Model-Compliance]]
