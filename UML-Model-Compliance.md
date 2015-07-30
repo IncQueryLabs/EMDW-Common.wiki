@@ -82,6 +82,7 @@ NS: Not Supported
 | State: Name                     |   FS   |                       |      |                       |
 | State: Entry (rALF OpaqueBehavior)|   PS   | Not yet integrated with rALF generator  |      |                       |
 | State: Exit (rALF OpaqueBehavior)|  PS    |  Not yet integrated with rALF generator  |      |                       |
+| State Machine redefinitoin           |      |                       |      |                       |
 |                                      |      |                       |      |                       |
 | **Association**                      |      |                       |      |                       |
 | Association: Name                    |   FS   |                       |      |                       |
