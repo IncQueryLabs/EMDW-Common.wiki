@@ -12,9 +12,9 @@
   * CI update site: ```http://static.incquerylabs.com/projects/ericsson/emdw-ci/```
     * ***Warning:*** while we work hard to keep the CI build usable at all times, you may run into installation and usability issues!
 * Categories:
-  * **EMDW**: Installs the core EMDW-MC and EMDW Runtime features and all of their essential requirements.
+  * **xUML-RT Model Compiler**: Installs the core EMDW-MC and EMDW Runtime features and all of their essential requirements.
     * Note that compiling and running the generated code is not considered a *feature* and therefore the Eclipse CDT is not installed if you select all features of this category.
-  * **EMDW Developer Features**: Includes a full-featured version of the tools needed for developing the EMDW framework 
+  * **xUML-RT Model Compiler Developer Features**: Includes a full-featured version of the tools needed for developing the EMDW framework 
     * EMF-IncQuery SDK
     * VIATRA Tranformation API
     * Eclipse C/C++ Development Tools (CDT) (please note that if you would like to execute the generated C++ code segments within Eclipse you need this feature)
@@ -33,7 +33,7 @@ After the installation has completed and Eclipse has restarted, you should see t
 
 #### If you did not install CDT features
 
-Papyrus has its own perspective defined for working with UML models. In the `Project explorer` related files of a given "model set" (files with same name as a UML model but using different extensions) are collapsed into a virtual element (the virtual element's name will be the same as contained elements'). You can open this virtual element like a directory to access the individual files. Note that double-clicking on any of these files will open the Papyrus editor, instead use the `Open` action from the local menu. Since the Model Compiler generates additional files with the same name as the UML model, these will also be put under the model set (`.xtuml`, `.trace` and `.cppmodel`).
+Papyrus has its own perspective defined for working with UML models. In the `Project explorer` related files of a given "model set" (files with same name as a UML model but using different extensions) are collapsed into a virtual element (the virtual element's name will be the same as contained elements'). You can open this virtual element like a directory to access the individual files. Note that double-clicking on any of these files will not open the Papyrus editor, instead use the `Open` action from the local menu. Since the Model Compiler generates additional files with the same name as the UML model, these will also be put under the model set (`.xtuml`, `.trace` and `.cppmodel`).
 
 #### If you installed CDT features
 
@@ -41,7 +41,7 @@ In Papyrus perspective in the Project Explorer you will not see the model by def
 
 ## Importing example projects
 
-There is a simple model packaged up with the installation of EMDW. Just select `New`, `Example...` and then in the `EMDW model Examples` category, select `Class based Ping-Pong example model`.
+There is a simple model packaged up with the installation of EMDW. Just select `New`, `Example...` and then in the `xUML-RT model examples` category, select `Advanced Ping-Pong example model`.
 
 ![New Example Project wizard](./images/mc/exampleWizard.png)
 
