@@ -21,8 +21,9 @@ NS: Not Supported
 | SignalEvent in Package               |      | Class Event or Protocol Signal, please clarify this part -> A: Both can bde defined in a package |      |                       | 
 |                                      |      |                       |      |                       |
 | **Component**                        |      |                       |      |                       |
-| Package in Component                 | FS   |                       | FS   |                       | 
-| Class in Component                   | FS   |                       | PS   |                       | 
+| Package in Compon ent                 | FS   |                       | FS   |                       | 
+| Class in Component as NestedClassifier| FS   |                       | PS   |                       | 
+| Class in Component as PackagedElement|      |                       |      |                       | 
 |                                      |      |                       |      |                       |
 | **Class**                            |      |                       |      |                       | 
 | Class: Name                          |  FS  |                       |  FS  |                       | 
