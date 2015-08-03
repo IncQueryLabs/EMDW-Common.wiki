@@ -50,7 +50,7 @@ Next, select the project from the list to add the example to your workspace.
 
 The project contains an UML model that can be used to try out the model compiler, a `readme` describing the example and any special instructions (for example, to copy a prepared `main.cc` file into the generated source folder).
 
-![Example readme file](./images/mc/readmeExample.png)
+![Example readme file](./images/mc/exampleReadme.png)
 
 ## Invoking the code generation
 
