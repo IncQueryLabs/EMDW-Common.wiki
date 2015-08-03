@@ -48,7 +48,9 @@ Next, select the project from the list to add the example to your workspace.
 
 ![Example selection wizard](./images/mc/pingpongExample.png)
 
-The project contains an UML model that can be used to try out the model compiler.
+The project contains an UML model that can be used to try out the model compiler, a `readme` describing the example and any special instructions (for example, to copy a prepared `main.cc` file into the generated source folder).
+
+![Example readme file](./images/mc/readmeExample.png)
 
 ## Invoking the code generation
 
@@ -57,7 +59,7 @@ Click on the `Generate CPP code for selected UML model` entry to generate the C+
 
 ![C++ Code Generation from Model Explorer](./images/mc/modelExplorerCodegeneration.png)
 
-After the generation is complete, the workspace will contain a new project named `com.ericsson.emdw.cpp.generated.code.<model_name>`
+After the generation is complete, the workspace will contain a new project named `com.ericsson.emdw.cpp.generated.code.<model_file_name>`
 
 The followings are not generated yet:
  - any files related to elements outside of components (e.g. global classes or type definitions)
