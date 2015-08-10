@@ -18,7 +18,7 @@ NS: Not Supported
 | **Package**                               |      |                       |      |                       |
 | Class in Package                          |  PS  | Classes in packages inside components are supported |  FS  |                       |
 | Data Type in Package                 |  NS    |                       | NS     |                       | 
-| SignalEvent in Package               |      | Class Event or Protocol Signal, please clarify this part -> A: Both can bde defined in a package |      |                       | 
+| SignalEvent in Package               |      | Class Event or Protocol Signal, please clarify this part -> A: Both can be defined in a package |      |                       | 
 |                                      |      |                       |      |                       |
 | **Component**                        |      |                       |      |                       |
 | Package in Compon ent                 | FS   |                       | FS   |                       | 
@@ -78,12 +78,12 @@ NS: Not Supported
 | Transition: Effect (rALF OpaqueBehavior)| PS     | Not yet integrated with rALF generator | PS     |                       |
 | Transition: single/multiple Trigger      |  PS    | Currently only single is supported ( We have an explicit validation rule NOT to allow multiple triggers ) | ?     |                       |
 | Transition: SignalEvent as Trigger|  FS    |                       | FS     |                       |
-| Transition: Guard Constraint (rALF OpaqueExpression)|  PS    |  Not yet integrated with rALF generator  | | NS                      |
+| Transition: Guard Constraint (rALF OpaqueExpression)|  PS    |  Not yet integrated with rALF generator  | NS |                     |
 | State                           |   FS   |                       | FS     |                       |
 | State: Name                     |   FS   |                       | FS     |                       |
 | State: Entry (rALF OpaqueBehavior)|   PS   | Not yet integrated with rALF generator  | FS     |                       |
 | State: Exit (rALF OpaqueBehavior)|  PS    |  Not yet integrated with rALF generator  | FS     |                       |
-| State Machine redefinitoin           |      |                       | NS     |                       |
+| State Machine redefinition           |      |                       | NS     |                       |
 |                                      |      |                       |      |                       |
 | **Association**                      |      |                       |      |                       |
 | Association: Name                    |   FS   |                       | FS     |                       |
