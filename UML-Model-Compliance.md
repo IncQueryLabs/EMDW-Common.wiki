@@ -107,7 +107,6 @@ NS: Not Supported
 | **Structured Data Type** |   NS   |                       | NS      |                       |
 | Structured Type: Name |      |                       |      |                       |
 | Structured Type Property |      |                       |      |                       |
-| Structured Type Property |      |                       |      |                       |
 | Structured Type Property: Type<BR>* UML Primitive Types<BR>* Enumeration<BR>* Structured Type<BR>* Named Primitive Types<BR>* Constrained Types     |      |                       |      |                       |
 | Structured Type Property: isUnique          |      |                       |      |                       |
 | Structured Type Property: isOrdered         |      |                       |      |                       |
