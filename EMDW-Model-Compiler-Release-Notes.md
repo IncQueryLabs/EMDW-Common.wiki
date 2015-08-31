@@ -24,7 +24,7 @@ Within the June drop the EMDW-MC project's main new features are the following:
 * Provided the first initial specification of the Ralf (reduced Alf) language based on Xtext.
 
 ## 2015.07
-Within the July drop the EMDW-MC project's main new features are the following:
+The EMDW project got better with the following features in the July drop:
 
 * Easier installation using a composite [update site](http://static.incquerylabs.com/projects/ericsson/milestones/latest/)  for both the MC and ME projects 
 * The EMDW model compiler now support “one-push of a button” code generation for easier testing.
@@ -32,3 +32,17 @@ Within the July drop the EMDW-MC project's main new features are the following:
  * Signal (Class Event) attributes and simple generalization
 * The rAlf (reduced Alf) syntax was extended with complex statements and operation invocations
 * The EMDW-MC feature was extended with built in example projects available through the Eclipse example mechanism.
+
+## 2015.07
+Within August the EMDW-MC project improved with the the following features:
+
+* The EMDW model compiler now supports the generation of  
+ * Class generalization 
+ * User defined enumerations
+* The current milestone now includes the first stable version of the rAlf (reduced Alf) parser that supports 
+  * basic arithmetic, expressions, signal handling, sets and simple queries 
+* EMDW-MC and ME now shares a common set of fetures within the executable modeling tool-chain, which includes:
+ * a common project nature
+ * the rAlf parser
+ * and a high-level EMF-IncQuery API for engine management
+
