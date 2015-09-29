@@ -41,7 +41,7 @@ Within August the EMDW-MC project improved with the the following features:
  * User defined enumerations
 * The current milestone now includes the first stable version of the rAlf (reduced Alf) parser that supports 
   * basic arithmetic, expressions, signal handling, sets and simple queries 
-* EMDW-MC and ME now shares a common set of fetures within the executable modeling tool-chain, which includes:
+* EMDW-MC and ME now shares a common set of features within the executable modeling tool-chain, which includes:
  * a common project nature
  * the rAlf parser
  * and a high-level EMF-IncQuery API for engine management
