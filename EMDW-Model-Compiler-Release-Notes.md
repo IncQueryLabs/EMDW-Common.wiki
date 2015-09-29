@@ -33,7 +33,7 @@ The EMDW project got better with the following features in the July drop:
 * The rAlf (reduced Alf) syntax was extended with complex statements and operation invocations
 * The EMDW-MC feature was extended with built in example projects available through the Eclipse example mechanism.
 
-## 2015.07
+## 2015.08
 Within August the EMDW-MC project improved with the the following features:
 
 * The EMDW model compiler now supports the generation of  
