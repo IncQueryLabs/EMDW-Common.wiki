@@ -48,12 +48,12 @@ Within August the EMDW-MC project improved with the the following features:
 
 ## 2015.09
 The 0.1 released version of the xUML-RT model compiler is out:
- * Update site for the released version is http://static.incquerylabs.com/projects/ericsson/releases/emdw-0.1.0/
+ * Tue Update site for the released version can be found at http://static.incquerylabs.com/projects/ericsson/releases/emdw-0.1.0/
   * It includes a lot of stability related fixes
   * Support for external classes
   * The first stable version of the rAlf snippet compiler for C++
- * Additionally, documentation for the compiler are also updated: 
+ * Additionally, the documentation of the model compiler is also updated: 
   * The **user guide** is available from: https://github.com/IncQueryLabs/EMDW-Common/wiki/EMDW-Model-Compiler-User-Guide
    * With the description how external classes can be integrated with the generated code
-  * and the **architecture guide** is available from https://github.com/IncQueryLabs/EMDW-MC/wiki/Architecture
+  * and the **architecture guide** is available from: https://github.com/IncQueryLabs/EMDW-MC/wiki/Architecture
 
