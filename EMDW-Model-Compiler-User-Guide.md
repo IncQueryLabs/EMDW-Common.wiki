@@ -68,6 +68,9 @@ The followings are not generated yet:
 
 The generated project contains a Makefile in the root directory and the code is set up with an empty main file so simply calling `make` in the command line is enough to compile the whole project.
 
+## Using external entities in the model
+For using external entities with `c++` implementation in the model, se [[Using external entities]]
+
 ### For advanced users with experience in using CDT
 
 You can import the generated project into CDT with selecting `Import`, `Project from existing Makefile`. This should set up the project with the proper CDT preferences and both compiling and running works from inside Eclipse. However, dealing with complexities like toolchains and paths may be required.
