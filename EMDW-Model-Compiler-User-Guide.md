@@ -5,13 +5,13 @@
 
 ### Installing EMDW Model Compiler features from update site
 
-* EMDW-MC and Runtime composite update site
+* EMDW-Common and EMDW-MC composite update site
   * Update site: ```http://static.incquerylabs.com/projects/ericsson/milestones/latest/```
   * Select and install the **xUML-RT Model Compiler** category
   * CI update site: ```http://static.incquerylabs.com/projects/ericsson/emdw-ci/```
     * ***Warning:*** while we work hard to keep the CI build usable at all times, you may run into installation and usability issues!
 * Categories:
-  * **xUML-RT Model Compiler**: Installs the core EMDW-MC and EMDW Runtime features and all of their essential requirements.
+  * **xUML-RT Model Compiler**: Installs the core EMDW-MC features and all of their essential requirements.
     * Note that compiling and running the generated code is not considered a *feature* and therefore the Eclipse CDT is not installed if you select all features of this category.
   * **xUML-RT Model Compiler Developer Features**: Includes a full-featured version of the tools needed for developing the EMDW framework 
     * EMF-IncQuery SDK
