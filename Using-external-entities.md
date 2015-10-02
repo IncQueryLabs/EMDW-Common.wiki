@@ -1,5 +1,3 @@
-## Using external entities
-
 External entities can be used in two different ways. The first is to implement the specified methods in the generated files, the second is to provide an implementation as external c++ header and body files.
 
 ### Implement methods in the generated file
