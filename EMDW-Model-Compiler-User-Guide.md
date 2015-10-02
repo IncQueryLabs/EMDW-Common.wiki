@@ -6,7 +6,8 @@
 ### Installing EMDW Model Compiler features from update site
 
 * EMDW-Common and EMDW-MC composite update site
-  * Update site: ```http://static.incquerylabs.com/projects/ericsson/milestones/latest/```
+  * Release update site: ```http://static.incquerylabs.com/projects/ericsson/releases/emdw-0.1.0/```
+  * Milestone Update site: ```http://static.incquerylabs.com/projects/ericsson/milestones/latest/```
   * Select and install the **xUML-RT Model Compiler** category
   * CI update site: ```http://static.incquerylabs.com/projects/ericsson/emdw-ci/```
     * ***Warning:*** while we work hard to keep the CI build usable at all times, you may run into installation and usability issues!
