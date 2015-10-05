@@ -69,6 +69,36 @@ The followings are not generated yet:
 
 The generated project contains a Makefile in the root directory and the code is set up with an empty main file so simply calling `make` in the command line is enough to compile the whole project.
 
+## Setting up the main file
+In order to use the generated code, the generated `main.cc` file should be edited with the instantiation of those classes that are needed to start the application and the main loop to process events generated during the execution of a given component instance.
+
+The following is a simply example from the Ping-Pong model available from the example projects and also in the repository on this link: https://github.com/IncQueryLabs/EMDW-Common/blob/master/examples/com.incquerylabs.emdw.example.pingpongsimple/main.cc
+
+```c++
+#include "PingPongSimple/Component/Component_def.hh"
+
+int main(int , char **) {
+    using namespace ::PingPongSimple::Component;
+
+    Ping* pi = new Ping();
+    Pong* po = new Pong();
+    Component* comp = Component::get_instance();
+
+    pi->R1_pong = po;
+    po->R1_ping = pi;
+
+    pi->perform_initialization();
+    po->perform_initialization();
+
+    for (int i = 0; i < 20; ++i) {
+        comp->process();
+    }
+
+    delete pi;
+    delete po;
+}
+```
+
 ## Using external entities in the model
 For using external entities with `c++` implementation in the model, see [[Using external entities]]
 
