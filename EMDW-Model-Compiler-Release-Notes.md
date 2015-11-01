@@ -65,3 +65,5 @@ Within October the EMDW-MC project improved with the the following features:
   * Memory consumption is within the 2 Gbyte range
   * The main bottleneck as of today is the scoping mechanism used in rAlf that can either be solved by changing the language or by providing a more sophisticated resolver implementation with advanced caching mechanisms. 
    * This issues is the problem responsible that transforming the same components in a larger model requires more time than in case of a smaller overall model.
+ * We executed many enhancements on the code by pruning out our backlog issues and also by enhancing the flattening mechanism of the rAlf snippet compiler to provide better readability of the generated code.
+ * A textual model study was also executed, which resulted in the findings summarized [here](https://github.com/IncQueryLabs/EMDW-Internal/wiki/Xtext-Language-Feature-Planning)
