@@ -48,7 +48,7 @@ Within August the EMDW-MC project improved with the the following features:
 
 ## 2015.09
 The 0.1 released version of the xUML-RT model compiler is out:
- * Tue Update site for the released version can be found at http://static.incquerylabs.com/projects/ericsson/releases/emdw-0.1.0/
+ * The Update site for the released version can be found at http://static.incquerylabs.com/projects/ericsson/releases/emdw-0.1.0/
   * It includes a lot of stability related fixes
   * Support for external classes
   * The first stable version of the rAlf snippet compiler for C++
@@ -57,3 +57,11 @@ The 0.1 released version of the xUML-RT model compiler is out:
    * With the description how external classes can be integrated with the generated code
   * and the **architecture guide** is available from: https://github.com/IncQueryLabs/EMDW-MC/wiki/Architecture
 
+## 2015.10
+Within October the EMDW-MC project improved with the the following features:
+ * An initial [scalability measurements](https://github.com/IncQueryLabs/EMDW-MC/wiki/Scalability-Evaluation) were executed on the MC toolchain, which can be concluded in the following way:
+  * The current implementation can scale up to industrial size problems, which contains 8 components with 20 classes and approximately 10000+ lines of rAlf source code.
+  * Incremental execution works as planned and the regeneration of a single component is usually the 1/N of the overall time, where N is the number of components in the model. 
+  * Memory consumption is within the 2 Gbyte range
+  * The main bottleneck as of today is the scoping mechanism used in rAlf that can either be solved by changing the language or by providing a more sophisticated resolver implementation with advanced caching mechanisms. 
+   * This issues is the problem responsible that transforming the same components in a larger model requires more time than in case of a smaller overall model.
