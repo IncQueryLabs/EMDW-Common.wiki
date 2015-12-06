@@ -67,3 +67,11 @@ Within October the EMDW-MC project improved with the the following features:
    * This issues is the problem responsible that transforming the same components in a larger model requires more time than in case of a smaller overall model.
  * We executed many enhancements on the code by pruning out our backlog issues and also by enhancing the flattening mechanism of the rAlf snippet compiler to provide better readability of the generated code.
  * A textual model study was also executed, which resulted in the findings summarized [here](https://github.com/IncQueryLabs/EMDW-Internal/wiki/Xtext-Language-Feature-Planning)
+
+## 2015.11
+Within November the EMDW-MC project improved with the the following features:
+ * Both the structure generator and the rAlf action language now supports Enumeration
+ * The robustness of the transformation chain is enhanced (see [issues](https://github.com/IncQueryLabs/EMDW-MC/issues?q=is%3Aissue+is%3Aclosed) in EMDW-MC github for more details)
+ * User experience enhanced with progress-bar in Papyrus
+ * EMDW-MC can now be executed as a plain Java application (also as Eclipse application and in headless mode)
+ * MWE2 integration is [completed](https://github.com/IncQueryLabs/EMDW-MC/tree/mwe2integration) for Eclipse based execution but plain Java is still not running
